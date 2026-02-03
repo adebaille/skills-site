@@ -1,0 +1,84 @@
+:root {
+  --primary: #8b25eb;
+  --background: #f9fafb;
+  --text: #111827;
+}
+
+/* Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+/* Header & footer */
+header,
+footer {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header {
+  background: var(--primary);
+  color: white;
+}
+
+/* Main layout */
+main {
+  display: flex;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Sections */
+section {
+  background: #eee;
+  padding: 1.5rem;
+  border-radius: 8px;
+  flex: 1;
+}
+
+/* Liste des skills */
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input,
+button {
+  padding: 0.6rem;
+  border-radius: 4px;
+}
+
+input {
+  border: 1px solid #ccc;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+}

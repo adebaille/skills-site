@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>Skills tracker</title>
+</head>
+<body>
+ <header>
+    <h1>Skills Tracker</h1>
+    <p>Suivi et gestion de mes compétences</p>
+  </header>
+
+  <main>
+    <!-- Section liste des skills -->
+    <section class="skills">
+      <h2>Liste des skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <!-- Section formulaire -->
+    <section class="add-skill">
+      <h2>Ajouter une skill</h2>
+      
+      <form action="/add-skill" method="post">
+        <label for="skill-name">Nom de la skill</label>
+        <input type="text" id="skill-name" name="skill-name" placeholder="Ex : React"/>
+
+        <button type="submit">Ajouter</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Skills Tracker</p>
+  </footer>
+</body>
+</html>
